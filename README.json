@@ -69,10 +69,10 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-30T19:16:37Z",
-                "open_issues": 117,
+                "open_issues": 118,
                 "owner": "merbanan",
                 "repo": "rtl_433",
-                "stars": 7992,
+                "stars": 8000,
                 "topics": [
                   "433mhz",
                   "rf",
@@ -97,10 +97,10 @@
                 "language": "C++",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-26T13:16:04Z",
-                "open_issues": 610,
+                "open_issues": 613,
                 "owner": "gnuradio",
                 "repo": "gnuradio",
-                "stars": 6392,
+                "stars": 6397,
                 "topics": [
                   "c-plus-plus",
                   "cybersecurity",
@@ -128,11 +128,11 @@
                 "id": 251043704,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T00:27:45Z",
+                "last_commit": "2026-12-03T00:30:04Z",
                 "open_issues": 157,
                 "owner": "portapack-mayhem",
                 "repo": "mayhem-firmware",
-                "stars": 5570,
+                "stars": 5572,
                 "topics": [
                   "hackrf",
                   "hackrf-components",
@@ -162,7 +162,7 @@
                 "open_issues": 61,
                 "owner": "miek",
                 "repo": "inspectrum",
-                "stars": 2554,
+                "stars": 2556,
                 "topics": [
                   "dsp",
                   "sdr"
@@ -193,7 +193,7 @@
                 "open_issues": 37,
                 "owner": "ikarus23",
                 "repo": "MifareClassicTool",
-                "stars": 6583,
+                "stars": 6590,
                 "topics": [
                   "android",
                   "android-nfc",
@@ -219,11 +219,11 @@
                 "id": 144465372,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T02:55:00Z",
-                "open_issues": 45,
+                "last_commit": "2026-12-03T04:02:27Z",
+                "open_issues": 42,
                 "owner": "RfidResearchGroup",
                 "repo": "proxmark3",
-                "stars": 6291,
+                "stars": 6295,
                 "topics": [
                   "125khz",
                   "clone",
@@ -262,10 +262,10 @@
                 "language": "C",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-11T06:47:53Z",
-                "open_issues": 167,
+                "open_issues": 169,
                 "owner": "RfidResearchGroup",
                 "repo": "ChameleonUltra",
-                "stars": 3299,
+                "stars": 3300,
                 "topics": [
                   "125khz",
                   "chameleon",
@@ -295,7 +295,7 @@
                 "language": "C",
                 "license": "LGPL-3.0",
                 "last_commit": "2025-03-05T13:47:26Z",
-                "open_issues": 123,
+                "open_issues": 124,
                 "owner": "nfc-tools",
                 "repo": "libnfc",
                 "stars": 2007,
@@ -331,7 +331,7 @@
                 "open_issues": 38,
                 "owner": "bettercap",
                 "repo": "bettercap",
-                "stars": 20391,
+                "stars": 20396,
                 "topics": [
                   "ble",
                   "deauthentication-attack",
@@ -394,7 +394,7 @@
                 "open_issues": 32,
                 "owner": "nccgroup",
                 "repo": "Sniffle",
-                "stars": 1215,
+                "stars": 1216,
                 "topics": [
                   "ble",
                   "bluetooth",
@@ -498,10 +498,10 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-12-02T03:16:01Z",
-                "open_issues": 203,
+                "open_issues": 202,
                 "owner": "justcallmekoko",
                 "repo": "ESP32Marauder",
-                "stars": 13305,
+                "stars": 13319,
                 "topics": [
                   "arduino",
                   "beacon",
@@ -550,7 +550,7 @@
                 "open_issues": 34,
                 "owner": "riverloopsec",
                 "repo": "killerbee",
-                "stars": 853,
+                "stars": 852,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:58:53.292Z"
@@ -571,7 +571,7 @@
                 "open_issues": 7,
                 "owner": "BishopFox",
                 "repo": "zigdiggity",
-                "stars": 298,
+                "stars": 297,
                 "topics": [
                   "iot-security",
                   "pentest-tool",
@@ -632,7 +632,7 @@
                 "open_issues": 120,
                 "owner": "P1sec",
                 "repo": "QCSuper",
-                "stars": 1685,
+                "stars": 1687,
                 "topics": [
                   "baseband",
                   "gsm",
@@ -740,11 +740,11 @@
                 "id": 1418094021,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T13:19:54Z",
+                "last_commit": "2026-12-02T13:40:40Z",
                 "open_issues": 0,
                 "owner": "emirmrkaljevic",
                 "repo": "usb-rea",
-                "stars": 515,
+                "stars": 528,
                 "topics": [
                   "cli",
                   "drivers",
@@ -781,11 +781,11 @@
                 "id": 31673071,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-10-14T19:27:44Z",
-                "open_issues": 64,
+                "last_commit": "2026-12-03T06:11:07Z",
+                "open_issues": 63,
                 "owner": "linux-can",
                 "repo": "can-utils",
-                "stars": 2980,
+                "stars": 2981,
                 "topics": [
                   "automotive",
                   "can-bus",
@@ -807,11 +807,11 @@
                 "id": 34701066,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-02T02:28:41Z",
-                "open_issues": 278,
+                "last_commit": "2026-12-03T02:07:24Z",
+                "open_issues": 279,
                 "owner": "collin80",
                 "repo": "SavvyCAN",
-                "stars": 1965,
+                "stars": 1967,
                 "topics": []
               },
               "first_seen": "2026-10-18T11:38:41.040Z"
@@ -829,7 +829,7 @@
                 "language": "Python",
                 "license": "LGPL-3.0",
                 "last_commit": "2026-12-01T20:24:35Z",
-                "open_issues": 255,
+                "open_issues": 256,
                 "owner": "hardbyte",
                 "repo": "python-can",
                 "stars": 1629,
@@ -906,7 +906,7 @@
                 "open_issues": 1,
                 "owner": "CSS-Electronics",
                 "repo": "can-bus-reverse-engineering-skills",
-                "stars": 266,
+                "stars": 267,
                 "topics": [
                   "agent-skills",
                   "can-bus",
@@ -1119,7 +1119,7 @@
                 "open_issues": 103,
                 "owner": "ReFirmLabs",
                 "repo": "binwalk",
-                "stars": 14760,
+                "stars": 14761,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:58:53.292Z"
@@ -1140,7 +1140,7 @@
                 "open_issues": 98,
                 "owner": "threat9",
                 "repo": "routersploit",
-                "stars": 13362,
+                "stars": 13368,
                 "topics": [
                   "bruteforce",
                   "creds",
@@ -1175,7 +1175,7 @@
                 "open_issues": 146,
                 "owner": "qilingframework",
                 "repo": "qiling",
-                "stars": 6205,
+                "stars": 6208,
                 "topics": [
                   "analysis",
                   "binary",
@@ -1208,7 +1208,7 @@
                 "open_issues": 21,
                 "owner": "LongSoft",
                 "repo": "UEFITool",
-                "stars": 5821,
+                "stars": 5824,
                 "topics": []
               },
               "first_seen": "2026-10-18T11:38:41.040Z"
@@ -1229,7 +1229,7 @@
                 "open_issues": 16,
                 "owner": "e-m-b-a",
                 "repo": "emba",
-                "stars": 3792,
+                "stars": 3795,
                 "topics": [
                   "artificial-intelligence",
                   "binary-analysis",
@@ -1271,7 +1271,7 @@
                 "open_issues": 49,
                 "owner": "onekey-sec",
                 "repo": "unblob",
-                "stars": 2673,
+                "stars": 2674,
                 "topics": [
                   "archive",
                   "compression",
@@ -1298,7 +1298,7 @@
                 "open_issues": 107,
                 "owner": "firmadyne",
                 "repo": "firmadyne",
-                "stars": 2131,
+                "stars": 2132,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:58:53.292Z"
@@ -1319,7 +1319,7 @@
                 "open_issues": 33,
                 "owner": "fkie-cad",
                 "repo": "cwe_checker",
-                "stars": 1366,
+                "stars": 1367,
                 "topics": [
                   "binary-analysis",
                   "cwe",
@@ -1372,7 +1372,7 @@
                 "open_issues": 48,
                 "owner": "pr0v3rbs",
                 "repo": "FirmAE",
-                "stars": 978,
+                "stars": 979,
                 "topics": [
                   "analysis",
                   "arbitration",
@@ -1452,8 +1452,8 @@
                 "id": 169076171,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T10:31:27Z",
-                "open_issues": 25,
+                "last_commit": "2026-12-02T23:42:07Z",
+                "open_issues": 27,
                 "owner": "emsec",
                 "repo": "hal",
                 "stars": 854,
@@ -1687,8 +1687,8 @@
                 "id": 334039020,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T02:54:00Z",
-                "open_issues": 88,
+                "last_commit": "2026-12-02T16:33:17Z",
+                "open_issues": 83,
                 "owner": "rehosting",
                 "repo": "penguin",
                 "stars": 77,
@@ -1743,11 +1743,11 @@
                 "id": 173228436,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T14:12:15Z",
-                "open_issues": 2222,
+                "last_commit": "2026-12-02T14:11:49Z",
+                "open_issues": 2224,
                 "owner": "NationalSecurityAgency",
                 "repo": "ghidra",
-                "stars": 101914,
+                "stars": 102011,
                 "topics": [
                   "disassembler",
                   "reverse-engineering",
@@ -1837,11 +1837,11 @@
                 "id": 189044704,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T03:51:22Z",
+                "last_commit": "2026-12-02T15:12:02Z",
                 "open_issues": 24,
                 "owner": "AFLplusplus",
                 "repo": "AFLplusplus",
-                "stars": 6921,
+                "stars": 6922,
                 "topics": [
                   "afl",
                   "afl-compiler",
@@ -1878,7 +1878,7 @@
                 "open_issues": 144,
                 "owner": "AFLplusplus",
                 "repo": "LibAFL",
-                "stars": 2697,
+                "stars": 2698,
                 "topics": [
                   "afl",
                   "afl-fuzz",
@@ -1942,7 +1942,7 @@
                 "open_issues": 20,
                 "owner": "espressif",
                 "repo": "esptool",
-                "stars": 6583,
+                "stars": 6584,
                 "topics": []
               },
               "first_seen": "2026-10-18T11:38:41.040Z"
@@ -1963,7 +1963,7 @@
                 "open_issues": 41,
                 "owner": "chipsec",
                 "repo": "chipsec",
-                "stars": 3335,
+                "stars": 3336,
                 "topics": [
                   "firmware",
                   "firmware-security",
@@ -2095,7 +2095,7 @@
                 "id": 1422481997,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T07:37:23Z",
+                "last_commit": "2026-12-03T07:38:44Z",
                 "open_issues": 0,
                 "owner": "emirmrkaljevic",
                 "repo": "iotaudit",
@@ -2262,7 +2262,7 @@
             "open_issues": 1,
             "owner": "hackgnar",
             "repo": "ble_ctf",
-            "stars": 794,
+            "stars": 795,
             "topics": []
           },
           "first_seen": "2026-10-18T11:38:41.040Z"
@@ -2418,10 +2418,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-05-30T00:29:18Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "jaredthecoder",
             "repo": "awesome-vehicle-security",
-            "stars": 4805,
+            "stars": 4808,
             "topics": [
               "automotive",
               "awesome",
@@ -2455,7 +2455,7 @@
             "open_issues": 11,
             "owner": "V33RU",
             "repo": "awesome-connected-things-sec",
-            "stars": 3585,
+            "stars": 3586,
             "topics": [
               "automotive-security",
               "awesome",
@@ -2492,7 +2492,7 @@
             "open_issues": 4,
             "owner": "fkie-cad",
             "repo": "awesome-embedded-and-iot-security",
-            "stars": 2546,
+            "stars": 2548,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2574,7 +2574,7 @@
             "open_issues": 0,
             "owner": "enovella",
             "repo": "TEE-reversing",
-            "stars": 1055,
+            "stars": 1057,
             "topics": [
               "android",
               "arm-trustzone",
@@ -2665,7 +2665,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:27:48.156Z",
+    "last_updated": "2026-12-03T08:09:26.653Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome tools, books, resources, software, documents and cool stuff about IoT and HW security.",
